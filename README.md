@@ -40,6 +40,20 @@ flowchart TD
     J -.-> F
     J -.-> H
 ```
+## Pipeline Automation & Execution
+
+The CommerceFlow pipeline is orchestrated using Databricks Workflows and scheduled to execute automatically every day at 6:00 AM.
+
+The workflow includes:
+
+- Incremental Bronze ingestion
+- Neon PostgreSQL synchronization using Delta Change Data Feed
+- Silver data cleaning and transformation
+- Gold business analytics
+
+Successful scheduled executions demonstrate automated pipeline orchestration, with recent execution times of approximately 3–4 minutes.
+
+![Automated Pipeline Execution](Dashboards/pipeline_execution.png)
 
 
 ## Dataset
